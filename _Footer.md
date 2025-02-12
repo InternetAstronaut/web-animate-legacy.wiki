@@ -1,0 +1,1 @@
+WebAnimate Wiki © [InternetAstronaut](https://github.com/InternetAstronaut) 2025!
